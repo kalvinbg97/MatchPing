@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "❤️ Apoyar MatchPing con PayPal · Donate with PayPal"
+    url: https://paypal.me/kalvinbg97
+    about: Donación voluntaria para apoyar el desarrollo · Voluntary donation to support development.
+  - name: "✉️ Contacto por correo · Email contact"
+    url: mailto:knstoreec@gmail.com
+    about: Para temas que no sean propuestas ni errores · For anything that is not a suggestion or a bug.

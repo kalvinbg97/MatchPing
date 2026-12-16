@@ -1,0 +1,62 @@
+name: "🐞 Reportar un error · Report a bug"
+description: Algo no funciona como debería · Something doesn't work as it should.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cuantos más detalles nos des, antes podremos arreglarlo. No pegues tu código de 6 dígitos.
+
+        The more details you give, the sooner we can fix it. Do not paste your 6-digit code. You can write in English or Spanish.
+  - type: textarea
+    id: que_paso
+    attributes:
+      label: ¿Qué pasó? · What happened?
+      placeholder: "Ejemplo / Example: salió la partida en el PC, pero al móvil no le llegó el aviso."
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Cómo podemos repetirlo? · How can we reproduce it?
+      placeholder: |
+        1. Conecté el móvil al PC
+        2. Bloqueé el móvil
+        3. ...
+    validations:
+      required: false
+  - type: input
+    id: movil
+    attributes:
+      label: Móvil (marca, modelo y versión de Android) · Phone (brand, model, Android version)
+      placeholder: "Ejemplo: Infinix Hot 60 Pro+, Android 15"
+    validations:
+      required: true
+  - type: input
+    id: versiones
+    attributes:
+      label: Versiones de MatchPing · MatchPing versions
+      description: La del PC está en Términos y avisos legales; la del móvil, en «Copiar diagnóstico» o al pie de los Términos.
+      placeholder: "Ejemplo: PC 1.2.0 · Android 2.20"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+        - Otro · Other
+    validations:
+      required: false
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro (opcional) · Log (optional)
+      description: |
+        Móvil: Ajustes y diagnóstico → «Copiar diagnóstico». PC: el contenido del recuadro «Registro» o del archivo %LOCALAPPDATA%\MatchPing\errores.log.
+      render: text
+    validations:
+      required: false
