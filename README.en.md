@@ -37,6 +37,11 @@ MatchPing is two pieces that talk to each other over your home Wi-Fi: a program 
 <p align="center">
   <img src="docs/img/pc.png" alt="MatchPing program for Windows" width="760">
 </p>
+<p align="center">
+  <img src="docs/img/movil-conexion.png" alt="Connect to the PC" width="250">
+  <img src="docs/img/movil-controles.png" alt="Controls" width="250">
+  <img src="docs/img/movil-aviso.png" alt="Phone alert" width="250">
+</p>
 
 ### How it works
 
