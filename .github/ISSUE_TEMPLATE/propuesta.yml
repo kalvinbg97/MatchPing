@@ -1,0 +1,36 @@
+name: "💡 Proponer una función nueva · Suggest a feature"
+description: Una idea para que MatchPing sea más útil · An idea to make MatchPing more useful.
+title: "[Propuesta] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por tu idea! Antes de enviarla, mira si alguien ya la propuso: si es así, vota con 👍 en esa propuesta en vez de crear otra.
+
+        Thanks for your idea! Before sending it, check whether someone already suggested it: if so, vote with 👍 on that one instead. You can write in English or Spanish.
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría que hiciera MatchPing? · What would you like MatchPing to do?
+      placeholder: "Ejemplo / Example: que el móvil vibre distinto cuando la partida es de ranked."
+    validations:
+      required: true
+  - type: textarea
+    id: para_que
+    attributes:
+      label: ¿Para qué te serviría? · How would it help you?
+      description: Cuéntanos la situación en la que la echas de menos · Tell us when you miss it.
+    validations:
+      required: false
+  - type: dropdown
+    id: donde
+    attributes:
+      label: ¿Dónde iría? · Where would it go?
+      options:
+        - App del móvil · Phone app
+        - Programa del PC · PC program
+        - Los dos · Both
+        - No estoy seguro · Not sure
+    validations:
+      required: true

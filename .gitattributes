@@ -1,0 +1,14 @@
+# Los archivos de Windows necesitan saltos de línea CRLF
+*.bat  text eol=crlf
+*.iss  text eol=crlf
+pc/*.txt text eol=crlf
+
+*.sh   text eol=lf
+
+# Binarios
+*.png  binary
+*.ico  binary
+*.bmp  binary
+*.ttf  binary
+*.ogg  binary
+*.rtf  binary

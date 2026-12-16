@@ -1,0 +1,20 @@
+# Claves de firma: NUNCA subirlas
+*.keystore
+*.jks
+
+# Compilación
+android/build/
+android/*.apk
+android/*.idsig
+pc/build/
+pc/dist/
+pc/salida/
+pc/.venv*/
+pc/*.spec
+__pycache__/
+*.pyc
+
+# Datos locales al ejecutar desde el código
+pc/config.json
+pc/errores.log
+pc/*.png
