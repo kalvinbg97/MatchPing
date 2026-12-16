@@ -1,0 +1,62 @@
+MatchPing - crear el instalador y probarlo como en un PC nuevo
+==============================================================
+
+A) CREAR EL INSTALADOR (en tu PC, una vez)
+------------------------------------------
+1. Descomprime MatchPing-PC.zip en una carpeta NUEVA (por ejemplo C:\MatchPing-fuente).
+   No hace falta mezclarlo con la carpeta vieja.
+2. Doble clic en  construir_instalador.bat
+   - La primera vez tarda unos minutos (prepara un Python limpio solo para construir).
+   - Si no tienes Inno Setup, lo instala solo con winget.
+3. Al terminar se abre la carpeta "salida" con  MatchPing-Setup-1.2.0.exe
+   Ese archivo es el instalador final. NO necesita Python en el PC donde se instale.
+
+
+B) PRUEBA LIMPIA (como si el PC no tuviera nada)
+------------------------------------------------
+Opcion 1 (la mas limpia): Windows Sandbox
+   Es un Windows vacio que se borra al cerrarlo. Viene en Windows 10/11 Pro.
+   - Activalo: Inicio > "Activar o desactivar las caracteristicas de Windows" >
+     marca "Espacio aislado de Windows" > reinicia.
+   - Abre "Windows Sandbox", copia dentro MatchPing-Setup-1.2.0.exe e instalalo.
+   - Sirve para comprobar que instala y abre sin Python. Dota no esta dentro del
+     Sandbox, asi que las pruebas de partida hazlas con la Opcion 2.
+
+Opcion 2 (en tu PC, empezando de cero)
+   1. Cierra MatchPing si esta abierto (el de iniciar.bat tambien).
+   2. Pulsa Win + R, escribe  %LOCALAPPDATA%  y Enter. Si existe una carpeta
+      "MatchPing", renombrala a "MatchPing-respaldo" (asi empieza vacio).
+   3. Ejecuta MatchPing-Setup-1.2.0.exe e instala.
+   4. En el movil, borra el PC del historial (la X) y conectate de nuevo con la
+      direccion y el codigo NUEVOS que muestra la ventana.
+   5. Registra los 8 botones con el asistente y prueba todo.
+   Si algo sale mal, borra la carpeta nueva y devuelve el nombre a "MatchPing-respaldo".
+
+
+C) LISTA DE PRUEBAS
+-------------------
+[ ] El instalador muestra la imagen de MatchPing y los textos en espanol
+[ ] Se crea el acceso directo en el escritorio y en el menu Inicio
+[ ] MatchPing se abre desde el acceso directo (sin ventana negra)
+[ ] Abrirlo dos veces avisa "MatchPing ya esta abierto"
+[ ] El movil se conecta SIN que Windows pregunte por el firewall
+[ ] Registrar los 8 botones (8 de 8 listos) y la zona del grupo
+[ ] Partida encontrada -> alerta en el movil -> Aceptar funciona
+[ ] Senal de preparados: enviar, Listo / No listo, cuenta de 30 s, estado del grupo
+[ ] Buscar partida y Cancelar
+[ ] Con el movil bloqueado llegan los avisos
+[ ] El instalador muestra la pagina "Terminos y condiciones" y no deja seguir sin aceptar
+[ ] La X lleva MatchPing a la bandeja (aviso la primera vez); minimizar lo deja en la barra de tareas
+[ ] En la bandeja: doble clic abre MatchPing; clic derecho muestra Abrir / Opciones / Salir de MatchPing
+[ ] Opciones (pie de la ventana): activar o quitar "Abrir MatchPing al iniciar Windows"
+[ ] Abrir MatchPing desde el acceso directo estando en la bandeja lo vuelve a mostrar
+[ ] "Abrir MatchPing al iniciar Windows": al reiniciar el PC arranca directo en la bandeja (sin ventana)
+[ ] Terminos y avisos legales: se abren desde el pie de la ventana
+[ ] Desinstalar desde Configuracion > Aplicaciones: se quita sin errores
+
+Notas
+- Windows puede mostrar "Windows protegio su PC" (SmartScreen) porque el instalador
+  no esta firmado. Pulsa "Mas informacion" y luego "Ejecutar de todas formas".
+- Tus datos (config.json y botones) viven en %LOCALAPPDATA%\MatchPing y no se borran
+  al desinstalar ni al actualizar. "Abrir carpeta de imagenes" abre esa carpeta.
+- Si MatchPing se cierra solo, revisa %LOCALAPPDATA%\MatchPing\errores.log y pegalo en el chat.
